@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-20",
+  "weekday": "星期日",
+  "focus": {
+    "title": "金融监管总局山东调研",
+    "summary": "金融监管总局局长丁向群带队赴山东调研，具体内容未公开，但监管动向可能影响个贷政策环境。"
+  },
+  "stats": [
+    {
+      "num": "25",
+      "unit": "基点",
+      "label": "美联储加息"
+    },
+    {
+      "num": "85",
+      "unit": "%",
+      "label": "1月加息概率"
+    },
+    {
+      "num": "13.2",
+      "unit": "%",
+      "label": "7月保费同比降"
+    },
+    {
+      "num": "3.7",
+      "unit": "%",
+      "label": "全年通胀率"
+    }
+  ],
+  "items": [
+    {
+      "category": "macro",
+      "tier": "T1",
+      "source": "金融监管总局·政策法规",
+      "score": 9,
+      "title": "金融监管总局山东调研",
+      "url": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1283403&itemId=915",
+      "summary": "调研内容未公开，具体细节未披露，但监管动向可能影响个贷政策环境。",
+      "reason": "监管政策变化直接影响个贷审批流程和风险控制。",
+      "dateNote": "2026-12-19",
+      "links": []
+    },
+    {
+      "category": "macro",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 8.5,
+      "title": "AI推高通胀，美联储或再加息25基点",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqiz1183225.shtml",
+      "summary": "纽约联储主席Williams称AI投资推高通胀，需更高利率；FOMC加息25基点，市场预期1月加息概率<b>85%</b>；11月CPI年化率<b>1.9%</b>，全年<b>3.7%</b>。",
+      "reason": "AI通胀压力下，个贷利率上行，增加借款成本和违约风险。",
+      "dateNote": "2026-12-18",
+      "links": []
+    },
+    {
+      "category": "macro",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 8,
+      "title": "黄金整固，高利率与需求韧性拉锯",
+      "url": "https://finance.sina.com.cn/money/future/roll/2026-12-18/doc-inkeqcvf5977819.shtml",
+      "summary": "ELX Prime认为黄金短期整固，中长期有修复空间；高利率预期与需求韧性拉锯，市场分歧增加波动，政策转向或利好估值修复。",
+      "reason": "高利率环境削弱个贷产品吸引力，需调整定价策略应对市场波动。",
+      "dateNote": "2026-12-18",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T1",
+      "source": "金融监管总局·新闻",
+      "score": 9,
+      "title": "金融消费投诉管理办法发布",
+      "url": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1283386&itemId=861",
+      "summary": "管理办法内容未公开，具体细节未披露，但投诉处理规范可能影响金融机构服务标准。",
+      "reason": "投诉处理新规要求个贷服务更透明，避免纠纷影响客户信任。",
+      "dateNote": "2026-12-18",
+      "links": []
+    },
+    {
+      "category": "consumer",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 7.5,
+      "title": "保费连降两月，对赌协议交1万押200万",
+      "url": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-18/doc-inkepxnq0638401.shtml",
+      "summary": "保费连降两月，7月同比降<b>13.2%</b>，8月降<b>13.6%</b>；保司对赌协议如交<b>1万</b>押<b>200万</b>业绩，未达标本金充公；上市险企新单保费下滑，中国人保降<b>14.9%</b>。",
+      "reason": "保费增长压力下，个贷业务或受波及，需创新产品提升竞争力。",
+      "dateNote": "2026-12-18",
+      "links": []
+    },
+    {
+      "category": "macro",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 8.5,
+      "title": "美股三重风险：估值、利率、AI",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepten6052202.shtml",
+      "summary": "美股面临三重风险：估值集中度、二十年高位利率、AI再评估；标普500指数11月收跌<b>3.00%</b>；家庭股票占比创纪录，市场容错空间收窄。",
+      "reason": "市场波动放大个贷资产风险，需加强贷后监控和压力测试。",
+      "dateNote": "2026-12-18",
+      "links": []
+    },
+    {
+      "category": "macro",
+      "tier": "T1",
+      "source": "央行·沟通交流",
+      "score": 7.5,
+      "title": "中越金融合作第七次会议",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121614334152205/index.html",
+      "summary": "中越金融与货币合作工作组第七次会议在北京召开，讨论宏观经济金融形势与货币政策等，深化双边本币合作。",
+      "reason": "区域合作深化为个贷跨境业务提供新机遇，拓展东南亚市场。",
+      "dateNote": "2026-12-16",
+      "links": []
+    }
+  ]
+}
