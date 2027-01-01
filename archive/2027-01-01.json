@@ -1,0 +1,164 @@
+{
+  "date": "2027-01-01",
+  "weekday": "星期五",
+  "focus": {
+    "title": "六大行密集公告：个人消费贷贴息延至2027年底",
+    "summary": "财政部等多部门12月29日发布通知，将个人消费贷款等四类贷款贴息政策延续至2027年12月31日。六大行密集公告，包括工行、农行、中行、建行、交行、邮储银行，明确个人消费贷（含信用卡分期）财政贴息政策延续实施。政策支持相关领域新发放信贷超<b>28万亿元</b>，个人消费贷贴息上限<b>5000元</b>，贴息比例<b>1个百分点</b>，增强消费和小微企业支持力度。"
+  },
+  "stats": [
+    {
+      "num": "6.73",
+      "unit": "亿",
+      "label": "信用卡数量"
+    },
+    {
+      "num": "28",
+      "unit": "万亿元",
+      "label": "新发放信贷规模"
+    },
+    {
+      "num": "1",
+      "unit": "个百分点",
+      "label": "贴息比例"
+    },
+    {
+      "num": "5000",
+      "unit": "元",
+      "label": "个人消费贷贴息上限"
+    }
+  ],
+  "items": [
+    {
+      "category": "mortgage",
+      "tier": "T1.5",
+      "source": "新浪财经",
+      "score": 8.5,
+      "title": "深圳公积金：装修提取上限25万，物业费550元/月",
+      "url": "https://finance.sina.com.cn/stock/estate/2027-01-01/doc-inkharuu0607503.shtml",
+      "summary": "深圳公积金新增装修住房提取，家庭合计可提取金额不超过<b>25万元</b>；支付住房物业费提取，家庭合计可提取金额不超过<b>550元/月</b>；装修提取按住房建筑面积×<b>1800元/平方米</b>。政策支持职工住房消费，提升提取便利性。",
+      "reason": "个贷从业者应优化客户提取策略，利用新规提升公积金服务效率。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 7.8,
+      "title": "兰州皋兰新华村镇银行被罚5万：征信违规",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-31/doc-inkfzure0909427.shtml",
+      "summary": "兰州皋兰新华村镇银行因违反征信管理规定，被罚款<b>5万元</b>；郭某被罚款<b>1万元</b>。警示银行加强征信合规管理，避免类似处罚。",
+      "reason": "个贷业务中，征信审核必须严格，确保数据准确合规。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 7.7,
+      "title": "兰州银行被罚45.77万：征信违规",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-31/doc-inkfzura0323970.shtml",
+      "summary": "兰州银行因违反征信管理规定，被罚款<b>45.77万元</b>；胡某浩、薛某彦各被罚款<b>9.15万元</b>。强调征信管理重要性，强化内控机制。",
+      "reason": "个贷从业者需强化征信合规意识，防止客户信息违规使用。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 7.9,
+      "title": "信用卡风控升级：额度收紧，睡眠卡清理",
+      "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzure0872042.shtml",
+      "summary": "年末信用卡风控升级，抚顺银行等对过期卡、睡眠卡实施止付、调额、注销。全国信用卡数量<b>6.73亿</b>张，银行优化客户结构，投向真实消费客群。",
+      "reason": "个贷从业者应调整风控策略，聚焦优质客户，减少风险敞口。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 7.6,
+      "title": "湖南株洲珠江农商行被罚45万：贷款分类不准",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-31/doc-inkfzura0288271.shtml",
+      "summary": "湖南株洲珠江农商行因重组贷款风险分类不准确等，被罚款<b>45万元</b>。刘航被警告。提醒贷款分类必须准确，防范风险。",
+      "reason": "个贷审批中，风险分类要精准，避免违规操作。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 8.1,
+      "title": "恒丰银行西安分行被罚120万：贷款三查不审慎",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-31/doc-inkfzuqy4648825.shtml",
+      "summary": "恒丰银行西安分行因贷款三查不审慎等，被罚款<b>120万元</b>；周少梅被禁止从事银行业工作<b>5年</b>，李蓓<b>4年</b>，孙鑫<b>3年</b>。强化贷款管理。",
+      "reason": "个贷业务中，三查必须审慎，防止贷款形成风险。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 7.5,
+      "title": "二手平台“短期”贷款暗语：私人借贷混迹",
+      "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzqih0971411.shtml",
+      "summary": "二手交易平台出现“短期”贷款宣传，商品标价<b>0.1元~20元</b>，引导至微信进行私人借贷。私人借贷风险高，个人信息泄露隐患大。",
+      "reason": "个贷从业者应警惕非法借贷，引导客户选择正规渠道。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 7.4,
+      "title": "农发行福建分行被罚210万：贷款三查不尽职",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-31/doc-inkfzqie0386912.shtml",
+      "summary": "农发行福建省分行因农地业务贷款三查不尽职等，被罚款<b>210万元</b>；多人被警告或罚款。加强内控管理，确保合规。",
+      "reason": "个贷业务中，三查必须尽职，避免贷款管理漏洞。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "macro",
+      "tier": "T1",
+      "source": "金融监管总局·新闻",
+      "score": 9.2,
+      "title": "保险资管公司监管评级办法发布",
+      "url": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1285299&itemId=861",
+      "summary": "国家金融监督管理总局发布《保险资产管理公司监管评级办法》通知。正文抓取失败，仅摘要：无。",
+      "reason": "个贷从业者关注监管变化，适应新规要求。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "risk",
+      "tier": "T2",
+      "source": "新浪财经",
+      "score": 7.8,
+      "title": "建设银行两分行被罚355万：贷款管理不到位",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfzqia4696607.shtml",
+      "summary": "建设银行泉州分行被罚<b>225万元</b>，石狮分行被罚<b>130万元</b>，合计<b>355万元</b>，涉多项贷款管理不到位。责任人被警告或罚款。",
+      "reason": "个贷管理必须到位，强化内控机制防范风险。",
+      "dateNote": "2026-12-31",
+      "links": []
+    },
+    {
+      "category": "macro",
+      "tier": "T1",
+      "source": "新浪财经",
+      "score": 9.5,
+      "title": "六大行密集公告：个人消费贷贴息延至2027年底",
+      "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfziza8900889.shtml",
+      "summary": "财政部等多部门通知，四类贷款贴息政策延续至2027年12月31日。六大行公告，个人消费贷贴息上限<b>5000元</b>，贴息比例<b>1个百分点</b>，支持新发放信贷超<b>28万亿元</b>。",
+      "reason": "个贷从业者利用贴息政策，推广消费贷产品提升业务量。",
+      "dateNote": "2026-12-31",
+      "links": []
+    }
+  ]
+}
